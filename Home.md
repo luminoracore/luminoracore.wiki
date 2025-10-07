@@ -178,7 +178,7 @@ We welcome contributions! See our [Contributing Guide](https://github.com/lumino
 
 ## 📞 Support & Community
 
-- 📧 **Email**: team@luminoracore.dev
+- 📧 **Email**: Contact@luminoracore.com
 - 🐛 **Issues**: [GitHub Issues](https://github.com/luminoracore/luminoracore/issues)
 - 📖 **Documentation**: [Complete Index](DOCUMENTATION_INDEX.md)
 
